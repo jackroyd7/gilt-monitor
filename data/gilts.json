@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "source": "UK Debt Management Office",
  "gilts": [
   {
@@ -245,7 +245,7 @@
    "cleanPrice": null,
    "dirtyPrice": null,
    "yield": null,
-   "amountInIssue": 43587.911
+   "amountInIssue": 44837.911
   },
   {
    "isin": "GB00BNNGP551",
