@@ -21,7 +21,7 @@ import {
   toX,
   useHiddenSeries,
 } from "./charts";
-import { ExpandButton, ExpandedChart } from "./ChartExpand";
+import { ChartActions, ExpandedChart } from "./ChartExpand";
 import Modal from "./Modal";
 import { Card } from "./Tiles";
 
@@ -290,23 +290,28 @@ export function RatesVsFx({ pairs }: { pairs: RatesFxPair[] }) {
           <RangePicker value={range} onChange={setRange} />
         </div>
       </div>
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        {legend}
-        <ExpandButton onClick={() => setExpanded(true)} className="ml-auto" />
+      <div data-export-chart data-export-title={`Rates vs FX: ${p.title}`}>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          {legend}
+          <ChartActions
+            onExpand={() => setExpanded(true)}
+            className="ml-auto"
+          />
+        </div>
+        {expanded && (
+          <ExpandedChart
+            title={`Rates vs FX: ${p.title}`}
+            onClose={() => setExpanded(false)}
+            render={(h) => (
+              <>
+                {legend}
+                {chart(h)}
+              </>
+            )}
+          />
+        )}
+        {chart(300)}
       </div>
-      {expanded && (
-        <ExpandedChart
-          title={`Rates vs FX: ${p.title}`}
-          onClose={() => setExpanded(false)}
-          render={(h) => (
-            <>
-              {legend}
-              {chart(h)}
-            </>
-          )}
-        />
-      )}
-      {chart(300)}
       <p className="mt-2 text-xs leading-relaxed text-ink-2">
         When UK yields rise relative to US or German yields, sterling usually
         strengthens. The lines moving together means rates are driving the

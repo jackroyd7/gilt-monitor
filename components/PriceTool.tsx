@@ -14,7 +14,7 @@ import {
   YAxis,
 } from "recharts";
 import { AXIS_TICK, fmtDate, toX } from "./charts";
-import { ExpandButton, ExpandedChart } from "./ChartExpand";
+import { ChartActions, ExpandedChart } from "./ChartExpand";
 import SymbolPicker from "./SymbolPicker";
 import {
   alignTo,
@@ -218,9 +218,9 @@ export default function PriceTool({
     measured && (measured.change >= 0 ? "var(--down)" : "var(--up)");
 
   return (
-    <div className="space-y-3">
+    <div className="space-y-3" data-export-chart data-export-title={name}>
       {/* Controls */}
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2" data-export-ignore>
         <div className="flex flex-wrap gap-0.5 rounded-md bg-surface-2 p-0.5">
           {RANGES.map((r) => (
             <Toggle
@@ -309,9 +309,10 @@ export default function PriceTool({
         >
           + Compare
         </button>
-        {expandable && (
-          <ExpandButton onClick={() => setExpanded(true)} className="ml-auto" />
-        )}
+        <ChartActions
+          onExpand={expandable ? () => setExpanded(true) : undefined}
+          className="ml-auto"
+        />
       </div>
       {expanded && (
         // Its own copy of the tools: ranges, averages and measures start afresh full screen.

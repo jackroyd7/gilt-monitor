@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ExpandButton, ExpandedChart } from "./ChartExpand";
+import { ChartActions, ExpandedChart } from "./ChartExpand";
 import {
   Bar,
   BarChart,
@@ -264,7 +264,15 @@ export function SeriesChart({
   const empty = data.length === 0;
 
   return (
-    <div className="space-y-2">
+    <div
+      className="space-y-2"
+      data-export-chart
+      data-export-title={title}
+      data-export-fallback={allSeries
+        .map((x) => x.name)
+        .slice(0, 3)
+        .join(" · ")}
+    >
       <div className="flex flex-wrap items-center justify-between gap-2">
         {showLegend && (
           <Legend series={allSeries} hidden={hidden} onToggle={toggle} />
@@ -273,7 +281,9 @@ export function SeriesChart({
           {xKind === "date" && controlledRange == null && (
             <RangePicker value={range} onChange={setRange} />
           )}
-          {expandable && <ExpandButton onClick={() => setExpanded(true)} />}
+          <ChartActions
+            onExpand={expandable ? () => setExpanded(true) : undefined}
+          />
         </div>
       </div>
       {expanded && (
@@ -458,12 +468,13 @@ export function GiltScatter({
   const showFit = !hidden.has("f");
   const [expanded, setExpanded] = useState(false);
   return (
-    <div className="space-y-2">
+    <div className="space-y-2" data-export-chart data-export-title={label}>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <Legend series={legend} hidden={hidden} onToggle={toggle} />
-        {expandable && (
-          <ExpandButton onClick={() => setExpanded(true)} className="ml-auto" />
-        )}
+        <ChartActions
+          onExpand={expandable ? () => setExpanded(true) : undefined}
+          className="ml-auto"
+        />
       </div>
       {expanded && (
         <ExpandedChart
@@ -592,13 +603,16 @@ export function MonthlyBars({
       </p>
     );
   return (
-    <div style={{ height }} className="relative">
-      {expandable && (
-        <ExpandButton
-          onClick={() => setExpanded(true)}
-          className="absolute top-0 right-0 z-10 bg-surface"
-        />
-      )}
+    <div
+      style={{ height }}
+      className="relative"
+      data-export-chart
+      data-export-title="Cash flows by month"
+    >
+      <ChartActions
+        onExpand={expandable ? () => setExpanded(true) : undefined}
+        className="absolute top-0 right-0 z-10 bg-surface"
+      />
       {expanded && (
         <ExpandedChart
           title="Cash flows by month"

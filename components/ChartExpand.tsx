@@ -7,6 +7,7 @@ import {
   useRef,
   useState,
 } from "react";
+import { CopyChartButton } from "./ExportButtons";
 import Modal, { FullScreenContext } from "./Modal";
 
 /** Whether a phone is held upright (to suggest turning it for a wider chart). */
@@ -44,6 +45,25 @@ export function ExpandButton({
     >
       ⤢
     </button>
+  );
+}
+
+/** The chart's buttons: copy as an image, and expand (left out when already full screen). */
+export function ChartActions({
+  onExpand,
+  className = "",
+}: {
+  onExpand?: () => void;
+  className?: string;
+}) {
+  return (
+    <span
+      data-export-ignore
+      className={`inline-flex items-center gap-1 ${className}`}
+    >
+      <CopyChartButton />
+      {onExpand && <ExpandButton onClick={onExpand} />}
+    </span>
   );
 }
 
