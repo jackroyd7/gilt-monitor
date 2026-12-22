@@ -1,73 +1,73 @@
 {
-  "updatedAt": "2026-12-21T16:52:32.380Z",
+  "updatedAt": "2026-12-22T01:24:40.948Z",
   "sources": {
     "boe": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
+      "checkedAt": "2026-12-22T01:24:40.948Z",
       "latestDate": "2026-12-17",
       "message": "uk_inflation, uk_nominal, uk_real, uk_ois_fwd, uk_ois"
     },
     "bundesbank": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
+      "checkedAt": "2026-12-22T01:24:40.948Z",
       "latestDate": "2026-12-21"
     },
     "ust": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
-      "latestDate": "2026-12-18"
+      "checkedAt": "2026-12-22T01:24:40.948Z",
+      "latestDate": "2026-12-21"
     },
     "dmo": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
-      "latestDate": "2026-12-21",
+      "checkedAt": "2026-12-22T01:24:40.948Z",
+      "latestDate": "2026-12-22",
       "message": "102 gilts, 0 with yields; prices unavailable: https://www.dmo.gov.uk/data/XmlDataReport?reportCode=D10B: no usable rows"
     },
     "gilt_history": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
-      "latestDate": "2026-12-18",
-      "message": "giltsyield price time 2026-12-21 16:50; prices are intraday; close not recorded yet"
+      "checkedAt": "2026-12-22T01:24:40.948Z",
+      "latestDate": "2026-12-21",
+      "message": "giltsyield price time 2026-12-21 17:00; giltsyield 2026-12-21: 102 gilts"
     },
     "boe_fx": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
+      "checkedAt": "2026-12-22T01:24:40.948Z",
       "latestDate": "2026-12-18"
     },
     "cftc": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
+      "checkedAt": "2026-12-22T01:24:40.948Z",
       "latestDate": "2026-12-16",
       "message": "JPY, CHF, GBP, EUR"
     },
     "macro": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
+      "checkedAt": "2026-12-22T01:24:40.948Z",
       "latestDate": "2026-12-01",
-      "message": "37 series; 25 failed: gdp_qoq.EA (fred CLVMNACSCAB1GQEA19): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLVMNACSCAB1GQEA19&cosd=2012-01-01 | gdp_qoq.DE (fred CLVMNACSCAB1GQDE): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLVMNACSCAB1GQDE&cosd=2012-01-01 | gdp_qoq.US (fred GDPC1): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1&cosd=2012-01-01 | gdp_yoy.US (fred GDPC1): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1&cosd=2012-01-01 | gdp_yoy.EA (fred CLVMNACSCAB1GQEA19): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLVMNACSCAB1GQEA19&cosd=2012-01-01 | gdp_yoy.DE (fred CLVMNACSCAB1GQDE): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLVMNACSCAB1GQDE&cosd=2012-01-01 | gdp_qoq.FR (fred CLVMNACSCAB1GQFR): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLVMNACSCAB1GQFR&cosd=2012-01-01 | gdp_yoy.FR (fred CLVMNACSCAB1GQFR): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLVMNACSCAB1GQFR&cosd=2012-01-01 | gdp_qoq.JP (fred JPNRGDPEXP): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=JPNRGDPEXP&cosd=2012-01-01 | gdp_yoy.JP (fred JPNRGDPEXP): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=JPNRGDPEXP&cosd=2012-01-01 | cpi.EA (fred CP0000EZ19M086NEST): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP0000EZ19M086NEST&cosd=2012-01-01 | cpi.US (fred CPIAUCSL): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2012-01-01 | cpi.FR (fred CP0000FRM086NEST): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP0000FRM086NEST&cosd=2012-01-01 | cpi.DE (fred CP0000DEM086NEST): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP0000DEM086NEST&cosd=2012-01-01 | core.US (fred CPILFESL): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2012-01-01 | rpi.US (fred PCEPILFE): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2012-01-01 | unemp.US (fred UNRATE): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2012-01-01 | unemp.DE (fred LRHUTTTTDEM156S): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTDEM156S&cosd=2012-01-01 | unemp.FR (fred LRHUTTTTFRM156S): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTFRM156S&cosd=2012-01-01 | unemp.JP (fred LRHUTTTTJPM156S): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTJPM156S&cosd=2012-01-01 | wages.US (fred CES0500000003): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=CES0500000003&cosd=2012-01-01 | payrolls.US (fred PAYEMS): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2012-01-01 | policy.US (fred DFEDTARU): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2012-01-01 | policy.EA (fred ECBDFR): 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR&cosd=2012-01-01 | core.EA (ecb ICP/M.U2.N.XEF000.4.ANR): The operation was aborted due to timeout"
+      "message": "37 series"
     },
     "commodities": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
-      "latestDate": "2026-12-21",
+      "checkedAt": "2026-12-22T01:24:40.948Z",
+      "latestDate": "2026-12-22",
       "message": "4 prices, 8 positioning"
     },
     "boe_policy": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
+      "checkedAt": "2026-12-22T01:24:40.948Z",
       "latestDate": "2026-12-18",
       "message": "16 upcoming MPC dates (next 2027-02-04)"
     },
     "rates": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
-      "latestDate": "2026-12-18",
-      "message": "failed: US_BEI5 T5YIE: 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE&cosd=2023-12-22 | US_BEI10 T10YIE: 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2023-12-22 | US_5Y5Y T5YIFR: 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIFR&cosd=2023-12-22 | US_REAL5 DFII5: 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII5&cosd=2023-12-22 | US_REAL10 DFII10: 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2023-12-22 | FED DFEDTARU: 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2023-12-22 | SOFR SOFR: 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2023-12-22 | ECB ECBDFR: 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR&cosd=2023-12-22 | ESTR ECBESTRVOLWGTTRMDMNRT: 403 Forbidden from https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBESTRVOLWGTTRMDMNRT&cosd=2023-12-22"
+      "checkedAt": "2026-12-22T01:24:40.948Z",
+      "latestDate": "2026-12-21",
+      "message": "14 series"
     },
     "stocks": {
       "ok": true,
-      "checkedAt": "2026-12-21T16:52:32.380Z",
-      "latestDate": "2026-12-21",
+      "checkedAt": "2026-12-22T01:24:40.948Z",
+      "latestDate": "2026-12-22",
       "message": "344/353 UK, European and Asian stocks, sector ETFs and commodity futures"
     }
   }
